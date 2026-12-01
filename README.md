@@ -1,6 +1,6 @@
 # Burmonte
 
-Burmonte is a static trading-education website built for Google Ads policy-compliant preparation. See `PLAN.md` for the launch plan and `HANDOFF-COPILOT.md` for the original build brief.
+Burmonte is a React and Vite trading-education website built for Google Ads policy-compliant preparation. Its interactive phone and market-study chart are illustrative learning visuals, not live financial data or trade instructions. See `PLAN.md` for the launch plan and `HANDOFF-COPILOT.md` for the original build brief.
 
 ## Pages
 
@@ -24,23 +24,29 @@ The supplied Deriv partner URL is already configured on `/start/`:
 
 Keep it marked `rel="sponsored nofollow"` and do not use it as a Google Ads final URL or tracking template.
 
-## Local preview
+## Local development
 
-From the repository root:
+Install dependencies and run the Vite development server from the repository root:
 
 ```powershell
-python -m http.server 8080
+npm install
+npm run dev
 ```
 
-Open `http://localhost:8080/`.
+Open the URL Vite prints (usually `http://localhost:5173/`). The production bundle is generated in `dist/`:
+
+```powershell
+npm run build
+npm run preview
+```
 
 ## Cloudflare deployment
 
 1. Push this repository to GitHub.
 2. In Cloudflare, open **Workers & Pages** and create an application.
 3. Connect the GitHub repository and select the `main` branch.
-4. Leave the build command blank and set the deploy directory to `/`.
-5. Deploy with `wrangler.jsonc`, or use Cloudflare's static-assets Git integration.
+4. Set the build command to `npm run build` and the deploy directory to `dist`.
+5. Use the repository's `wrangler.jsonc` for Wrangler deployments; it serves Vite's output from `dist/`.
 6. Add the custom domain only after confirming all routes and HTTPS work.
 
 ### Bots and challenges
