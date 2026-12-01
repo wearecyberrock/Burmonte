@@ -1,6 +1,7 @@
 # Handoff for GitHub Copilot: build Burmonte
 
-Read `PLAN.md` first (sections 1 to 6), and `docs/google-ads-research.md` for the Google Ads rules.
+Read `PLAN.md` first (sections 1 to 6), `docs/google-ads-research.md` for the Google Ads rules, and **`DESIGN.md`**
+for the look. Use `brand/tokens.css` for every colour, font and shadow, and `brand/logo.png` as the logo and favicon.
 Do everything below. The owner is not technical: deliver finished work, not questions about web design.
 
 ## Build

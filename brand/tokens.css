@@ -1,0 +1,42 @@
+/* Burmonte design tokens: from the Burmonte logo (navy tile, white "B", cyan signal dot and arc),
+   in the Agentsar Spider-Verse family. Every Burmonte page and asset uses these; never hard-code colours. */
+:root {
+  /* Brand (from the logo) */
+  --bm-navy: #061824;        /* the logo tile */
+  --bm-navy-2: #0c2434;      /* raised panels */
+  --bm-navy-3: #13324a;      /* borders and lines */
+  --bm-cyan: #7bd8ff;        /* the signal dot and arc: links, focus, highlights */
+  --bm-cyan-deep: #2aa8dc;   /* cyan on light backgrounds (readable) */
+  --bm-white: #ffffff;       /* the "B" */
+  --bm-muted: #9fb4c3;       /* secondary text on navy */
+
+  /* Agentsar Spider-Verse accents (used sparingly: offsets, stickers, glitch) */
+  --av-red: #ff2e63;
+  --av-yellow: #ffd23f;
+
+  /* Meaning */
+  --bm-risk: #ffb020;        /* risk warnings: amber, never alarming red */
+  --bm-ok: #3ddc84;
+
+  /* Type */
+  --bm-font-display: "Space Grotesk", system-ui, sans-serif;   /* headings, like the bold "B" */
+  --bm-font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --bm-font-mono: "JetBrains Mono", ui-monospace, monospace;   /* labels, numbers, disclaimers' headings */
+
+  /* Shape: the rounded square of the logo */
+  --bm-radius: 18px;
+  --bm-radius-sm: 10px;
+
+  /* The comic offset shadow (Agentsar): cyan by default, red for primary actions */
+  --bm-shadow: 5px 5px 0 var(--bm-cyan);
+  --bm-shadow-hot: 5px 5px 0 var(--av-red);
+}
+
+/* Light mode keeps the brand: white paper, navy ink, deep cyan accents */
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bm-surface: #f6fafc; --bm-ink: #061824; --bm-muted: #4a6272; --bm-line: #d5e3ec; --bm-accent: var(--bm-cyan-deep);
+  }
+}
+:root { --bm-surface: var(--bm-navy); --bm-ink: var(--bm-white); --bm-line: var(--bm-navy-3); --bm-accent: var(--bm-cyan); }
+:root[data-theme="dark"] { --bm-surface: var(--bm-navy); --bm-ink: var(--bm-white); --bm-muted: #9fb4c3; --bm-line: var(--bm-navy-3); --bm-accent: var(--bm-cyan); }
