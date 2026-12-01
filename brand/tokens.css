@@ -32,11 +32,13 @@
   --bm-shadow-hot: 5px 5px 0 var(--av-red);
 }
 
+/* Dark is the default */
+:root { --bm-surface: var(--bm-navy); --bm-ink: var(--bm-white); --bm-line: var(--bm-navy-3); --bm-accent: var(--bm-cyan); }
+
 /* Light mode keeps the brand: white paper, navy ink, deep cyan accents */
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
     --bm-surface: #f6fafc; --bm-ink: #061824; --bm-muted: #4a6272; --bm-line: #d5e3ec; --bm-accent: var(--bm-cyan-deep);
   }
 }
-:root { --bm-surface: var(--bm-navy); --bm-ink: var(--bm-white); --bm-line: var(--bm-navy-3); --bm-accent: var(--bm-cyan); }
 :root[data-theme="dark"] { --bm-surface: var(--bm-navy); --bm-ink: var(--bm-white); --bm-muted: #9fb4c3; --bm-line: var(--bm-navy-3); --bm-accent: var(--bm-cyan); }
