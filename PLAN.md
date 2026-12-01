@@ -65,3 +65,34 @@ is a website and an ad setup that follow Google's rules, so he can advertise aga
 - The target countries.
 - Whether Burmonte holds any financial licence.
 - His Deriv affiliate links and his brand assets.
+
+## 6. The business model (client update, 1 December 2026)
+It is a two-tier funnel:
+1. **Front end:** Google Ads go to Burmonte's education site. Visitors open a Deriv account through the partner link.
+2. **Back end:** leads message Burmonte on WhatsApp or chat. Burmonte refers them to a third-party trading academy
+   for a commission.
+
+**The site has four pages:**
+- `/`: trading education (market structure, risk management, execution), with a "Message us to get started" button.
+- `/start`: step 1, a free practice account through the Deriv partner link (labelled as a partner link); step 2,
+  message the team to enrol.
+- `/about`: Burmonte as an independent trading-education and referral agency, with a real email and WhatsApp.
+- `/legal`: privacy, terms, the risk warning, and an affiliate disclosure covering BOTH broker sign-ups AND academy
+  referrals.
+
+**Ads:**
+- Search Network only, Display off.
+- Educational keywords only ("learn forex trading", "technical analysis course", "trading mentorship"). Never
+  "Deriv" or other broker brand terms.
+- Learning-focused copy: no profit claims, no binary options.
+
+**Cautions that still apply:**
+- Google judges the landing page, not only the ad. If the site's real job is pushing Deriv sign-ups, it can still
+  fall under Financial Services: verification is needed in many countries, and an education front with a broker
+  funnel behind it can be treated as misleading. The education must be real and substantial, and Deriv only a
+  tool inside it.
+- Disclose the academy referral commission as clearly as the broker link.
+- The WhatsApp script must not promise results or offer signals.
+- The ban still comes first (section 1).
+
+**Next:** write the landing page copy and the ad keyword and copy list, then build the four pages.
