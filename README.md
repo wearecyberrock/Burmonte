@@ -45,8 +45,8 @@ npm run preview
 1. Push this repository to GitHub.
 2. In Cloudflare, open **Workers & Pages** and create an application.
 3. Connect the GitHub repository and select the `main` branch.
-4. Set the build command to `npm run build` and the deploy directory to `dist`.
-5. Use the repository's `wrangler.jsonc` for Wrangler deployments; it serves Vite's output from `dist/`.
+4. Configure the Worker deploy command as `npx wrangler deploy`.
+5. `wrangler.jsonc` runs `npm run build` before deployment and serves Vite's `dist/` output. Do not configure a separate static Pages output directory for this Worker.
 6. Add the custom domain only after confirming all routes and HTTPS work.
 
 ### Bots and challenges

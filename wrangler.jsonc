@@ -2,6 +2,9 @@
   "name": "burmonte",
   "compatibility_date": "2026-11-30",
   "main": "./worker.js",
+  "build": {
+    "command": "npm run build"
+  },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
