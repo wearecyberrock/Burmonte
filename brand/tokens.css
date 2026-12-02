@@ -1,44 +1,45 @@
 /* Burmonte design tokens: from the Burmonte logo (navy tile, white "B", cyan signal dot and arc),
-   in the Agentsar Spider-Verse family. Every Burmonte page and asset uses these; never hard-code colours. */
+   in the Agentsar family. Light educational mode is the default for Google Ads trust & clarity. */
 :root {
   /* Brand (from the logo) */
-  --bm-navy: #061824;        /* the logo tile */
-  --bm-navy-2: #0c2434;      /* raised panels */
-  --bm-navy-3: #13324a;      /* borders and lines */
-  --bm-cyan: #7bd8ff;        /* the signal dot and arc: links, focus, highlights */
-  --bm-cyan-deep: #2aa8dc;   /* cyan on light backgrounds (readable) */
-  --bm-white: #ffffff;       /* the "B" */
-  --bm-muted: #9fb4c3;       /* secondary text on navy */
+  --bm-navy: #061824;        /* primary dark ink & logo tile */
+  --bm-navy-2: #0c2434;      /* dark contrast panels */
+  --bm-navy-3: #13324a;      /* dark borders */
+  --bm-cyan: #7bd8ff;        /* the signal dot and arc */
+  --bm-cyan-deep: #0b7ea8;   /* high-contrast cyan on light backgrounds (WCAG AA+) */
+  --bm-cyan-soft: #e6f6fc;   /* soft educational highlight tint */
+  --bm-white: #ffffff;       /* pure surface cards */
+  --bm-paper: #f6fafc;       /* main light page background */
+  --bm-muted: #476070;       /* secondary body text on light background */
 
-  /* Agentsar Spider-Verse accents (used sparingly: offsets, stickers, glitch) */
+  /* Agentsar accents (used sparingly) */
   --av-red: #ff2e63;
   --av-yellow: #ffd23f;
 
   /* Meaning */
-  --bm-risk: #ffb020;        /* risk warnings: amber, never alarming red */
-  --bm-ok: #3ddc84;
+  --bm-risk: #ffb020;        /* risk warnings: calm amber, never alarming red */
+  --bm-risk-bg: #fff6e0;     /* soft amber risk banner surface */
+  --bm-ok: #16a34a;          /* educational positive / WhatsApp accent */
+  --bm-whatsapp: #25d366;    /* authentic WhatsApp GUI green */
+  --bm-whatsapp-dark: #075e54;
 
   /* Type */
-  --bm-font-display: "Space Grotesk", system-ui, sans-serif;   /* headings, like the bold "B" */
+  --bm-font-display: "Space Grotesk", system-ui, sans-serif;
   --bm-font-body: "Plus Jakarta Sans", system-ui, sans-serif;
-  --bm-font-mono: "JetBrains Mono", ui-monospace, monospace;   /* labels, numbers, disclaimers' headings */
+  --bm-font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  /* Shape: the rounded square of the logo */
+  /* Shape */
   --bm-radius: 18px;
   --bm-radius-sm: 10px;
 
-  /* The comic offset shadow (Agentsar): cyan by default, red for primary actions */
-  --bm-shadow: 5px 5px 0 var(--bm-cyan);
-  --bm-shadow-hot: 5px 5px 0 var(--av-red);
-}
+  /* Default Light Educational Surface */
+  --bm-surface: var(--bm-paper);
+  --bm-ink: var(--bm-navy);
+  --bm-line: #d5e3ec;
+  --bm-accent: var(--bm-cyan-deep);
 
-/* Dark is the default */
-:root { --bm-surface: var(--bm-navy); --bm-ink: var(--bm-white); --bm-line: var(--bm-navy-3); --bm-accent: var(--bm-cyan); }
-
-/* Light mode keeps the brand: white paper, navy ink, deep cyan accents */
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    --bm-surface: #f6fafc; --bm-ink: #061824; --bm-muted: #4a6272; --bm-line: #d5e3ec; --bm-accent: var(--bm-cyan-deep);
-  }
+  /* Crisp editorial elevation */
+  --bm-shadow: 0 12px 32px rgba(6, 24, 36, 0.08);
+  --bm-shadow-sm: 0 4px 14px rgba(6, 24, 36, 0.06);
+  --bm-shadow-hot: 0 10px 24px rgba(11, 126, 168, 0.22);
 }
-:root[data-theme="dark"] { --bm-surface: var(--bm-navy); --bm-ink: var(--bm-white); --bm-muted: #9fb4c3; --bm-line: var(--bm-navy-3); --bm-accent: var(--bm-cyan); }

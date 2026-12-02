@@ -1,28 +1,27 @@
 # Burmonte
 
-Burmonte is a React and Vite trading-education website built for Google Ads policy-compliant preparation. Its interactive phone and market-study chart are illustrative learning visuals, not live financial data or trade instructions. See `PLAN.md` for the launch plan and `HANDOFF-COPILOT.md` for the original build brief.
+Burmonte is a React and Vite trading-education website built for Google Ads policy-compliant preparation. It uses a light educational theme (`brand/tokens.css`), authentic learner photography, structured Deriv platform modules (Deriv Trader, Deriv MT5, Deriv Go), a persistent 3D animated WhatsApp phone widget, and prominent risk and affiliate disclosures. Its interactive market-study chart is an illustrative learning visual, not live financial data or trade instructions. See `PLAN.md` for the launch plan and `HANDOFF-COPILOT.md` for the original build brief.
 
 ## Pages
 
-- `/` - independent education and starter course overview
-- `/start/` - practice-account and course-enrolment journey
-- `/about/` - agency identity and contact
-- `/legal/` - privacy, terms, risk and disclosure notices
+- `/` - educational landing page, Deriv platform modules, curriculum overview, illustrative study chart, and dual conversion funnel
+- `/start/` - practice-account and WhatsApp study-guidance journey
+- `/about/` - independent educational identity and contact channels
+- `/legal/` - risk disclosure, affiliate transparency, privacy policy, terms of service, and editorial policy
 
-## Placeholders to replace
+## Configuration (`src/site/config.ts`)
 
-| Placeholder | Where | Required value |
+Update `BURMONTE_CONFIG` in `src/site/config.ts` before launch:
+
+| Key | Where | Required value |
 |---|---|---|
-| `WHATSAPP_NUMBER` | All pages | International WhatsApp number with country code, digits only |
-| `hello@burmonte.com` | `about/index.html` | A real monitored email address |
+| `whatsappNumber` | `src/site/config.ts` | International WhatsApp number with country code, digits only (replaces `WHATSAPP_NUMBER`) |
+| `contactEmail` | `src/site/config.ts` | A real monitored email address (replaces `hello@burmonte.com`) |
+| `derivAffiliateUrl` | `src/site/config.ts` | Configured as `https://t.deriv.link?t=EUKAYZS4EX2A` |
 | `[SUSPENSION REASON]` | `appeal/appeal-letter.md` | Exact reason shown in Google Ads |
 | `[ACCOUNT ID]` | `appeal/appeal-letter.md` | Suspended account ID |
 
-The supplied Deriv partner URL is already configured on `/start/`:
-
-`https://t.deriv.link?t=EUKAYZS4EX2A`
-
-Keep it marked `rel="sponsored nofollow"` and do not use it as a Google Ads final URL or tracking template.
+Keep external affiliate links marked `rel="nofollow sponsored noopener noreferrer"` and do not use the partner link as a Google Ads final URL or tracking template.
 
 ## Local development
 
