@@ -1,45 +1,41 @@
-/* Burmonte design tokens: from the Burmonte logo (navy tile, white "B", cyan signal dot and arc),
-   in the Agentsar family. Light educational mode is the default for Google Ads trust & clarity. */
+/* BURMONTE × Blueprint Academy — Obsidian, Sovereign Gold, BURMONTE Signal Cyan & Deriv Coral */
 :root {
-  /* Brand (from the logo) */
-  --bm-navy: #061824;        /* primary dark ink & logo tile */
-  --bm-navy-2: #0c2434;      /* dark contrast panels */
-  --bm-navy-3: #13324a;      /* dark borders */
-  --bm-cyan: #7bd8ff;        /* the signal dot and arc */
-  --bm-cyan-deep: #0b7ea8;   /* high-contrast cyan on light backgrounds (WCAG AA+) */
-  --bm-cyan-soft: #e6f6fc;   /* soft educational highlight tint */
-  --bm-white: #ffffff;       /* pure surface cards */
-  --bm-paper: #f6fafc;       /* main light page background */
-  --bm-muted: #476070;       /* secondary body text on light background */
+  /* Deep Obsidian / Midnight Emerald-Black Canvas */
+  --bm-obsidian: #060908;
+  --bm-obsidian-2: #0b1210;
+  --bm-navy-deep: #061824;
+  --bm-panel: rgba(11, 18, 16, 0.72);
+  --bm-panel-strong: rgba(12, 22, 20, 0.88);
+  --bm-line: rgba(212, 175, 55, 0.18);
+  --bm-line-soft: rgba(248, 247, 242, 0.09);
 
-  /* Agentsar accents (used sparingly) */
-  --av-red: #ff2e63;
-  --av-yellow: #ffd23f;
+  /* Brand Sovereign Gold Accents (Blueprint Academy) */
+  --bm-gold: #d4af37;
+  --bm-gold-champagne: #f3d576;
+  --bm-gold-bronze: #8c6d1f;
 
-  /* Meaning */
-  --bm-risk: #ffb020;        /* risk warnings: calm amber, never alarming red */
-  --bm-risk-bg: #fff6e0;     /* soft amber risk banner surface */
-  --bm-ok: #16a34a;          /* educational positive / WhatsApp accent */
-  --bm-whatsapp: #25d366;    /* authentic WhatsApp GUI green */
+  /* Classic BURMONTE Signal Cyan & Deriv Spark */
+  --bm-cyan: #7bd8ff;
+  --bm-deriv: #ff444f;
+
+  /* Action & Growth Emerald / WhatsApp */
+  --bm-emerald: #10b981;
+  --bm-whatsapp: #25d366;
   --bm-whatsapp-dark: #075e54;
 
+  /* Crisp Ivory Typography */
+  --bm-ivory: #f8f7f2;
+  --bm-muted: #9eb0aa;
+  --bm-subtle: #6e827b;
+
   /* Type */
-  --bm-font-display: "Space Grotesk", system-ui, sans-serif;
+  --bm-font-display: "Syne", "Space Grotesk", system-ui, sans-serif;
   --bm-font-body: "Plus Jakarta Sans", system-ui, sans-serif;
   --bm-font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  /* Shape */
-  --bm-radius: 18px;
-  --bm-radius-sm: 10px;
-
-  /* Default Light Educational Surface */
-  --bm-surface: var(--bm-paper);
-  --bm-ink: var(--bm-navy);
-  --bm-line: #d5e3ec;
-  --bm-accent: var(--bm-cyan-deep);
-
-  /* Crisp editorial elevation */
-  --bm-shadow: 0 12px 32px rgba(6, 24, 36, 0.08);
-  --bm-shadow-sm: 0 4px 14px rgba(6, 24, 36, 0.06);
-  --bm-shadow-hot: 0 10px 24px rgba(11, 126, 168, 0.22);
+  /* Radii & Shadows */
+  --bm-radius: 20px;
+  --bm-radius-sm: 12px;
+  --bm-shadow-gold: 0 18px 46px rgba(212, 175, 55, 0.22);
+  --bm-shadow-deep: 0 28px 80px rgba(0, 0, 0, 0.65);
 }
